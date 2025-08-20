@@ -1,5 +1,4 @@
 import React, { useState } from 'react'
-import { Link } from 'react-router-dom'
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
@@ -31,18 +30,18 @@ export default function Header() {
 
           {/* Desktop Auth Buttons */}
           <div className="hidden md:flex items-center space-x-4">
-            <Link
-              to="/login"
+            <a
+              href="/app"
               className="text-gray-600 hover:text-primary-600 font-medium transition-colors"
             >
               Sign in
-            </Link>
-            <Link
-              to="/login"
+            </a>
+            <a
+              href="/app"
               className="btn-primary"
             >
               Get Started
-            </Link>
+            </a>
           </div>
 
           {/* Mobile menu button */}
@@ -88,20 +87,20 @@ export default function Header() {
                 Contact
               </a>
               <div className="flex flex-col space-y-3 pt-4 border-t border-gray-200">
-                <Link
-                  to="/login"
+                <a
+                  href="/app"
                   className="text-center text-gray-600 hover:text-primary-600 font-medium transition-colors"
                   onClick={() => setIsMenuOpen(false)}
                 >
                   Sign in
-                </Link>
-                <Link
-                  to="/login"
+                </a>
+                <a
+                  href="/app"
                   className="btn-primary text-center"
                   onClick={() => setIsMenuOpen(false)}
                 >
                   Get Started
-                </Link>
+                </a>
               </div>
             </nav>
           </div>

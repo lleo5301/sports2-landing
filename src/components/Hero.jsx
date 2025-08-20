@@ -1,5 +1,4 @@
 import React from 'react'
-import { Link } from 'react-router-dom'
 
 export default function Hero() {
   return (
@@ -69,12 +68,12 @@ export default function Hero() {
 
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 animate-slide-up">
-            <Link
-              to="/login"
+            <a
+              href="/app"
               className="w-full sm:w-auto bg-white text-primary-600 hover:bg-gray-50 font-semibold py-4 px-8 rounded-lg transition-all duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-1"
             >
               Access Your Team Dashboard
-            </Link>
+            </a>
             <button className="w-full sm:w-auto bg-white/20 backdrop-blur-sm border border-white/30 text-white hover:bg-white/30 font-semibold py-4 px-8 rounded-lg transition-all duration-200">
               Watch Demo
             </button>
