@@ -69,7 +69,7 @@ export default function Hero() {
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 animate-slide-up">
             <a
-              href="/app"
+              href="/app/login"
               className="w-full sm:w-auto bg-white text-primary-600 hover:bg-gray-50 font-semibold py-4 px-8 rounded-lg transition-all duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-1"
             >
               Access Your Team Dashboard

@@ -31,13 +31,13 @@ export default function Header() {
           {/* Desktop Auth Buttons */}
           <div className="hidden md:flex items-center space-x-4">
             <a
-              href="/app"
+              href="/app/login"
               className="text-gray-600 hover:text-primary-600 font-medium transition-colors"
             >
               Sign in
             </a>
             <a
-              href="/app"
+              href="/app/login"
               className="btn-primary"
             >
               Get Started
@@ -88,14 +88,14 @@ export default function Header() {
               </a>
               <div className="flex flex-col space-y-3 pt-4 border-t border-gray-200">
                 <a
-                  href="/app"
+                  href="/app/login"
                   className="text-center text-gray-600 hover:text-primary-600 font-medium transition-colors"
                   onClick={() => setIsMenuOpen(false)}
                 >
                   Sign in
                 </a>
                 <a
-                  href="/app"
+                  href="/app/login"
                   className="btn-primary text-center"
                   onClick={() => setIsMenuOpen(false)}
                 >
