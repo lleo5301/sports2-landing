@@ -1,6 +1,9 @@
 # Multi-stage build for landing page
 FROM node:18-alpine as build
 
+# Accept build arguments
+ARG VITE_API_URL=http://localhost/api
+
 # Set working directory
 WORKDIR /app
 
@@ -12,6 +15,9 @@ RUN npm install
 
 # Copy source code
 COPY . .
+
+# Set environment variable for build
+ENV VITE_API_URL=$VITE_API_URL
 
 # Build the application
 RUN npm run build
